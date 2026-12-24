@@ -1,10 +1,35 @@
 # Anime Management Web Application
 
-A Java web application for managing anime, built using **Spring MVC** and **JSP**. This project demonstrates a traditional Spring MVC architecture with server-side rendering, form handling, validation, centralized exception handling, and RESTful APIs.
+A Java web application for managing anime, built using **Spring MVC** and **JSP**.
 
 ## Screenshots
 
-\<table>   \<tr>     \<td align="center">\<strong>Home Page\</strong>\</td>     \<td align="center">\<strong>Anime List\</strong>\</td>   \</tr>   \<tr>     \<td>\<img src="docs/screenshots/home-anime.png" width="400">\</td>     \<td>\<img src="docs/screenshots/anime-list.png" width="400">\</td>   \</tr>   \<tr>     \<td align="center">\<strong>Anime Details\</strong>\</td>     \<td align="center">\<strong>Add Anime\</strong>\</td>   \</tr>   \<tr>     \<td>\<img src="docs/screenshots/anime-details.png" width="400">\</td>     \<td>\<img src="docs/screenshots/add-anime.png" width="400">\</td>   \</tr>   \<tr>     \<td colspan="2" align="center">\<strong>Form Validation\</strong>\</td>   \</tr>   \<tr>     \<td colspan="2" align="center">       \<img src="docs/screenshots/validation-errors.png" width="400">     \</td>   \</tr> \</table>
+<table>
+  <tr>
+    <th>Home Page</th>
+    <th>Anime List</th>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/home-anime.png" width="400"></td>
+    <td><img src="docs/screenshots/anime-list.png" width="400"></td>
+  </tr>
+  <tr>
+    <th>Anime Details</th>
+    <th>Add Anime</th>
+  </tr>
+  <tr>
+    <td><img src="docs/screenshots/anime-details.png" width="400"></td>
+    <td><img src="docs/screenshots/add-anime.png" width="400"></td>
+  </tr>
+  <tr>
+    <th colspan="2">Form Validation</th>
+  </tr>
+  <tr>
+    <td colspan="2" align="center">
+      <img src="docs/screenshots/validation-errors.png" width="400">
+    </td>
+  </tr>
+</table>
 
 ## Features
 
@@ -22,7 +47,7 @@ A Java web application for managing anime, built using **Spring MVC** and **JSP*
 
 - **Java 27**
 - **Spring Framework 7**
-  - Spring MVC
+- **Spring MVC**
 - **JSP & JSTL**
 - **Jakarta Servlet API**
 - **Jakarta Bean Validation**
@@ -31,25 +56,6 @@ A Java web application for managing anime, built using **Spring MVC** and **JSP*
 - **Apache Tomcat 10.1**
 - **Lombok**
 - **HTML & CSS**
-
-## Project Structure
-
-```text
-src/
-└── main/
-    ├── java/
-    │   └── org/example/web/
-    │       ├── config/
-    │       ├── controllers/
-    │       ├── entity/
-    │       ├── service/
-    │       └── ...
-    └── webapp/
-        ├── WEB-INF/
-        │   └── views/
-        ├── css/
-        └── images/
-```
 
 ## Getting Started
 
@@ -81,7 +87,7 @@ mvn clean package
 
 4. Deploy the generated WAR file to **Apache Tomcat 10.1.x**.
 
-5. Start the server and open the application:
+5. Open the application:
 
 ```text
 http://localhost:8080/mvc_task/
