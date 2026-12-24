@@ -1,32 +1,19 @@
 # Anime Management Web Application
 
-A Java web application for managing anime, built using **Spring MVC** and **JSP**. The project demonstrates the implementation of a traditional Spring MVC web application with server-side rendering, form handling, validation, and RESTful APIs.
+A Java web application for managing anime, built using **Spring MVC** and **JSP**. This project demonstrates a traditional Spring MVC architecture with server-side rendering, form handling, validation, centralized exception handling, and RESTful APIs.
 
 ## Screenshots
 
-### Home Page
-![Home Anime](docs/screenshots/home-anime.png)
-
-### Anime List
-![Anime List](docs/screenshots/anime-list.png)
-
-### Anime Details
-![Anime Details](docs/screenshots/anime-details.png)
-
-### Add Anime
-![Add Anime](docs/screenshots/add-anime.png)
-
-### Form Validation
-![Validation Errors](docs/screenshots/validation-errors.png)
+\<table>   \<tr>     \<td align="center">\<strong>Home Page\</strong>\</td>     \<td align="center">\<strong>Anime List\</strong>\</td>   \</tr>   \<tr>     \<td>\<img src="docs/screenshots/home-anime.png" width="400">\</td>     \<td>\<img src="docs/screenshots/anime-list.png" width="400">\</td>   \</tr>   \<tr>     \<td align="center">\<strong>Anime Details\</strong>\</td>     \<td align="center">\<strong>Add Anime\</strong>\</td>   \</tr>   \<tr>     \<td>\<img src="docs/screenshots/anime-details.png" width="400">\</td>     \<td>\<img src="docs/screenshots/add-anime.png" width="400">\</td>   \</tr>   \<tr>     \<td colspan="2" align="center">\<strong>Form Validation\</strong>\</td>   \</tr>   \<tr>     \<td colspan="2" align="center">       \<img src="docs/screenshots/validation-errors.png" width="400">     \</td>   \</tr> \</table>
 
 ## Features
 
-- **Spring MVC** for handling web requests and application flow.
-- **JSP & JSTL** for server-side rendering and dynamic views.
+- **Spring MVC** for handling HTTP requests and application flow.
+- **JSP & JSTL** for dynamic server-side rendering.
 - **Layered Architecture** separating Controllers and Services.
 - **Anime Management** through web endpoints.
-- **RESTful APIs** supporting CRUD operations.
-- **Data Binding** for mapping form data to Java objects.
+- **RESTful APIs** supporting CRUD operations (GET, POST, PUT, PATCH, DELETE).
+- **Data Binding** for mapping submitted form data to Java objects.
 - **Bean Validation** for validating user input.
 - **Centralized Exception Handling** using `@ControllerAdvice`.
 - **Static Resource Handling** for CSS and images.
@@ -41,29 +28,27 @@ A Java web application for managing anime, built using **Spring MVC** and **JSP*
 - **Jakarta Bean Validation**
 - **Hibernate Validator**
 - **Maven**
-- **Apache Tomcat 10**
+- **Apache Tomcat 10.1**
 - **Lombok**
 - **HTML & CSS**
 
 ## Project Structure
 
-The application follows a layered architecture:
-
 ```text
-src
-├── main
-│   ├── java
-│   │   └── org.example.web
-│   │       ├── config
-│   │       ├── controllers
-│   │       ├── entity
-│   │       ├── service
-│   │       └── ...
-│   └── webapp
-│       ├── WEB-INF
-│       │   └── views
-│       ├── css
-│       └── images
+src/
+└── main/
+    ├── java/
+    │   └── org/example/web/
+    │       ├── config/
+    │       ├── controllers/
+    │       ├── entity/
+    │       ├── service/
+    │       └── ...
+    └── webapp/
+        ├── WEB-INF/
+        │   └── views/
+        ├── css/
+        └── images/
 ```
 
 ## Getting Started
@@ -96,7 +81,7 @@ mvn clean package
 
 4. Deploy the generated WAR file to **Apache Tomcat 10.1.x**.
 
-5. Start the application and open it in your browser:
+5. Start the server and open the application:
 
 ```text
 http://localhost:8080/mvc_task/
